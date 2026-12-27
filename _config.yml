@@ -1,0 +1,22 @@
+# Keep retired campaigns and legacy exports in source control, outside Pages.
+exclude:
+  - assets/blouson-archive.jpeg
+  - assets/blouson-board.jpeg
+  - assets/blouson-campaign.webp
+  - assets/bolero-archive.webp
+  - assets/bolero-board.webp
+  - assets/bolero-campaign.webp
+  - assets/duna-black-archive.webp
+  - assets/duna-black-campaign.webp
+  - assets/duna-board.webp
+  - assets/duna-white-archive.webp
+  - assets/duna-white-campaign.webp
+  - assets/overcoat-archive.jpeg
+  - assets/overcoat-board.jpeg
+  - assets/overcoat-campaign.webp
+  - assets/trench-archive.jpeg
+  - assets/trench-board.jpeg
+  - assets/trench-campaign.webp
+  - bolero-board.webp
+  - bolero.webp
+  - wb
